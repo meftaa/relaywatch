@@ -1,4 +1,4 @@
-# NOT ACTIVE: this file only runs if the repo is pushed to GitHub (needs your approval).
+# ACTIVE on github.com/meftaa/relaywatch (public). Observer name: github-actions-us.
 # Collects one round every 3 hours and commits the raw observations back (append-only).
 name: collect
 on:
