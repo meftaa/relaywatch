@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T11:42:14.361Z",
- "observations": 49,
+ "generatedAt": "2026-12-11T11:50:34.795Z",
+ "observations": 60,
  "days": 1,
  "retention": {
   "startedAt": "2026-12-11T11:40:50.105Z",
@@ -77,13 +77,13 @@
    "outliers": [
     "relay1"
    ],
-   "at": "2026-12-11T11:42:08.466Z",
+   "at": "2026-12-11T11:50:31.392Z",
    "evidence": [
-    "f3b06d5f185b6ab049b1ae68",
-    "f532f4d748c8a78cd8c07e52",
-    "90b5828df21d29e765cf9a35",
-    "4e0bf41ac8e3620212e574a4",
-    "5dfba589def5282e992d7c7a"
+    "edab43583165542fb7cbdc99",
+    "6c5ce712f0e8393c6ffb73ca",
+    "4dc40da6cbf907fea3a123ab",
+    "535a9f15b3e64982364f4cd7",
+    "1fa06f6f48b82033559dd61c"
    ],
    "evidenceFiles": [
     "data/observations/2026-12-11.jsonl"
@@ -92,73 +92,73 @@
  ],
  "nodes": {
   "relay1:4246": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "availability": 1,
    "p50": 0.563,
    "p95": 0.579
   },
   "relay3:4246": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "availability": 1,
    "p50": 0.741,
    "p95": 0.766
   },
   "relay4:4246": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "availability": 1,
-   "p50": 0.754,
+   "p50": 0.765,
    "p95": 0.862
   },
   "relay2:4246": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "availability": 1,
    "p50": 0.694,
    "p95": 0.749
   },
   "relay5:4246": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "availability": 1,
    "p50": 0.828,
    "p95": 0.889
   },
   "relay1:443": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "availability": 1,
-   "p50": 0.549,
+   "p50": 0.524,
    "p95": 0.586
   },
   "relay2:443": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "availability": 1,
-   "p50": 0.713,
+   "p50": 0.694,
    "p95": 0.742
   },
   "relay3:443": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "availability": 1,
-   "p50": 0.748,
+   "p50": 0.741,
    "p95": 0.762
   },
   "relay4:443": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "availability": 1,
-   "p50": 0.77,
+   "p50": 0.766,
    "p95": 0.865
   },
   "relay5:443": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "availability": 1,
-   "p50": 0.83,
+   "p50": 0.816,
    "p95": 0.888
   }
  },
