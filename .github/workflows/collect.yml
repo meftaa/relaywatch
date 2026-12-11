@@ -1,0 +1,27 @@
+# NOT ACTIVE: this file only runs if the repo is pushed to GitHub (needs your approval).
+# Collects one round every 3 hours and commits the raw observations back (append-only).
+name: collect
+on:
+  schedule: [{ cron: '17 */3 * * *' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: collect, cancel-in-progress: false }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: node scripts/collect.mjs
+        env: { RELAYWATCH_OBSERVER: github-actions-us }
+      - run: node scripts/analyze.mjs
+      - name: commit observations
+        run: |
+          git config user.name relaywatch-bot
+          git config user.email relaywatch-bot@users.noreply.github.com
+          git add data reports
+          git diff --cached --quiet || git commit -m "observations $(date -u +%FT%TZ)"
+          git push

@@ -1,0 +1,16 @@
+{
+ "observedAt": "2026-12-11T10:22:08+00:00",
+ "observer": "manual check from user's PC (Linux VM), Asia/Dhaka network",
+ "url": "https://relay5.taperelay.com:4246/v1/info",
+ "http": 200,
+ "seconds": 0.331978,
+ "remoteIp": "43.164.1.79",
+ "headers": [
+  "access-control-allow-origin: *",
+  "cache-control: no-store",
+  "content-type: application/json; charset=utf-8",
+  "date: Fri, 11 Dec 2026 10:22:07 GMT"
+ ],
+ "bodySha256": "e5c885edbd9d9505a022dca660873bf0063b527340e4b360d352886f2c97ef07",
+ "body": "{\"protocol\":\"taperelay\",\"versions\":[\"1\"],\"servers\":[\"relay5.taperelay.com:4246\",\"relay5.taperelay.com:443\"],\"operator\":{\"name\":\"TapeRelay_5\",\"contact\":\"https://x.com/TapeOutWorld\",\"ids\":{\"eip155:196\":\"9\"}},\"quota\":{\"storageBytes\":5368709120},\"pricing\":{\"model\":\"paid\",\"url\":\"https://www.taperelay.com/#pricing\",\"summary\":\"每枚电路 5 GiB 免费；套餐 5 GiB、90 天、0.005 BEM，在控制台「节点」页买 / 5 GiB free per circuit; package: 5 GiB, 90 days, 0.005 BEM, on the console Nodes page\",\"payments\":[{\"chain\":\"eip155:196\",\"contract\":\"0x0b02e11b0d4aa2ba7f497422d3aca59e6e2463c6\",\"operator\":\"9\"}]},\"retention\":{\"afterLastReferenceDays\":30,\"afterNotOkDays\":90,\"afterOverQuotaDays\":90,\"inboxDays\":30,\"uploadDays\":30},\"acceptsEncrypted\":true,\"features\":[\"scopes\",\"gateway-stats\",\"server-messages\",\"dev-keys\",\"recycle-bin\",\"push\",\"self-id\",\"self-keys\",\"self-ephemeral\"]}"
+}

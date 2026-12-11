@@ -1,0 +1,13 @@
+{
+  "name": "relaywatch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent history, config-drift and incident records for TapeRelay nodes. Read-only, no wallet.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "analyze": "node scripts/analyze.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
