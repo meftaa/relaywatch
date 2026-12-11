@@ -1,8 +1,8 @@
 # RelayWatch report
 
-Generated 2026-12-11T11:16:34.992Z from 27 raw observations over 1 day(s) (2026-12-11 → 2026-12-11). Observers: manual-pc, github-actions-us.
+Generated 2026-12-11T11:16:56.343Z from 38 raw observations over 1 day(s) (2026-12-11 → 2026-12-11). Observers: manual-pc, github-actions-us.
 
-## Summary (latest snapshot, 2026-12-11T10:41:58.188Z)
+## Summary (latest snapshot, 2026-12-11T11:16:54.664Z)
 
 - **Config drift:** relay1 advertises `retention.inboxDays = 3`, while relay2, relay3, relay4, relay5 advertise `30`. This is what each node's `/v1/info` states; whether a node actually applies the setting is not tested.
 - **Ongoing outages:** none.
@@ -16,22 +16,22 @@ Generated 2026-12-11T11:16:34.992Z from 27 raw observations over 1 day(s) (2026-
 
 ## Events
 
-- **Config drift** · `retention.inboxDays` · majority 30, outliers: relay1 = 3 · seen 2026-12-11T10:41:58.186Z · evidence aaeaab64b82b6f0a6b4a8ddc, 129e34c16d66ec410a4f106b, 46e8973b5d1f196f6addf5c6, 8e9576f3a2fd3f24e328024b, 5625f52816d78bda786a5b45
+- **Config drift** · `retention.inboxDays` · majority 30, outliers: relay1 = 3 · seen 2026-12-11T11:16:54.662Z · evidence d70c960390e496a134e9cf6c, 0f37f9b80947f04a715ab209, 8a6a7a2552418f9f4d072611, 638b5974df393c01d28dd53f, 1f82e4245d3b014bdf0cd40c
 
 ## Availability (all observers combined)
 
 | Endpoint | Checks | Up | Availability | p50 s | p95 s |
 |---|---|---|---|---|---|
-| relay1:4246 | 3 | 3 | 100.0% | 0.542771 | 0.563 |
-| relay1:443 | 2 | 2 | 100.0% | 0.586 | 0.586 |
-| relay2:4246 | 3 | 3 | 100.0% | 0.382 | 0.731 |
-| relay2:443 | 2 | 2 | 100.0% | 0.713 | 0.713 |
-| relay3:4246 | 3 | 3 | 100.0% | 0.401 | 0.766 |
-| relay3:443 | 2 | 2 | 100.0% | 0.762 | 0.762 |
-| relay4:4246 | 3 | 3 | 100.0% | 0.536 | 0.81 |
-| relay4:443 | 2 | 2 | 100.0% | 0.751 | 0.751 |
-| relay5:4246 | 3 | 3 | 100.0% | 0.586 | 0.828 |
-| relay5:443 | 2 | 2 | 100.0% | 0.816 | 0.816 |
+| relay1:4246 | 4 | 4 | 100.0% | 0.563 | 0.579 |
+| relay1:443 | 3 | 3 | 100.0% | 0.549 | 0.586 |
+| relay2:4246 | 4 | 4 | 100.0% | 0.694 | 0.731 |
+| relay2:443 | 3 | 3 | 100.0% | 0.694 | 0.713 |
+| relay3:4246 | 4 | 4 | 100.0% | 0.741 | 0.766 |
+| relay3:443 | 3 | 3 | 100.0% | 0.741 | 0.762 |
+| relay4:4246 | 4 | 4 | 100.0% | 0.754 | 0.81 |
+| relay4:443 | 3 | 3 | 100.0% | 0.751 | 0.77 |
+| relay5:4246 | 4 | 4 | 100.0% | 0.828 | 0.84 |
+| relay5:443 | 3 | 3 | 100.0% | 0.816 | 0.83 |
 
 ## Measurement limits
 
