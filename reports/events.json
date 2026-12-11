@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T10:24:26.319Z",
- "observations": 16,
+ "generatedAt": "2026-12-11T10:42:01.251Z",
+ "observations": 27,
  "days": 1,
  "events": [
   {
@@ -17,13 +17,13 @@
    "outliers": [
     "relay1"
    ],
-   "at": "2026-12-11T10:24:25.640Z",
+   "at": "2026-12-11T10:41:58.186Z",
    "evidence": [
-    "1804b56351adbd7928baeba4",
-    "2804955ba6ba8f5b04beb551",
-    "8e3ac53297e9d8da8dd90d8c",
-    "ede4be0dbd5b8703b8f4553c",
-    "5127d83394aa3e025df89da6"
+    "aaeaab64b82b6f0a6b4a8ddc",
+    "129e34c16d66ec410a4f106b",
+    "46e8973b5d1f196f6addf5c6",
+    "8e9576f3a2fd3f24e328024b",
+    "5625f52816d78bda786a5b45"
    ],
    "evidenceFiles": [
     "data/observations/2026-12-11.jsonl"
@@ -32,74 +32,74 @@
  ],
  "nodes": {
   "relay1:4246": {
-   "checks": 2,
-   "up": 2,
+   "checks": 3,
+   "up": 3,
    "availability": 1,
-   "p50": 0.563,
+   "p50": 0.542771,
    "p95": 0.563
   },
   "relay3:4246": {
-   "checks": 2,
-   "up": 2,
+   "checks": 3,
+   "up": 3,
    "availability": 1,
    "p50": 0.401,
-   "p95": 0.401
+   "p95": 0.766
   },
   "relay4:4246": {
-   "checks": 2,
-   "up": 2,
+   "checks": 3,
+   "up": 3,
    "availability": 1,
    "p50": 0.536,
-   "p95": 0.536
+   "p95": 0.81
   },
   "relay2:4246": {
-   "checks": 2,
-   "up": 2,
+   "checks": 3,
+   "up": 3,
    "availability": 1,
    "p50": 0.382,
-   "p95": 0.382
+   "p95": 0.731
   },
   "relay5:4246": {
-   "checks": 2,
-   "up": 2,
+   "checks": 3,
+   "up": 3,
    "availability": 1,
    "p50": 0.586,
-   "p95": 0.586
+   "p95": 0.828
   },
   "relay1:443": {
-   "checks": 1,
-   "up": 1,
+   "checks": 2,
+   "up": 2,
    "availability": 1,
    "p50": 0.586,
    "p95": 0.586
   },
   "relay2:443": {
-   "checks": 1,
-   "up": 1,
+   "checks": 2,
+   "up": 2,
    "availability": 1,
-   "p50": 0.381,
-   "p95": 0.381
+   "p50": 0.713,
+   "p95": 0.713
   },
   "relay3:443": {
-   "checks": 1,
-   "up": 1,
+   "checks": 2,
+   "up": 2,
    "availability": 1,
-   "p50": 0.398,
-   "p95": 0.398
+   "p50": 0.762,
+   "p95": 0.762
   },
   "relay4:443": {
-   "checks": 1,
-   "up": 1,
+   "checks": 2,
+   "up": 2,
    "availability": 1,
-   "p50": 0.538,
-   "p95": 0.538
+   "p50": 0.751,
+   "p95": 0.751
   },
   "relay5:443": {
-   "checks": 1,
-   "up": 1,
+   "checks": 2,
+   "up": 2,
    "availability": 1,
-   "p50": 0.588,
-   "p95": 0.588
+   "p50": 0.816,
+   "p95": 0.816
   }
  },
  "warnings": []
