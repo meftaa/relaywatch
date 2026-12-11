@@ -1,7 +1,67 @@
 {
- "generatedAt": "2026-12-11T11:16:56.343Z",
+ "generatedAt": "2026-12-11T11:41:56.392Z",
  "observations": 38,
  "days": 1,
+ "retention": {
+  "startedAt": "2026-12-11T11:40:50.105Z",
+  "nodes": [
+   {
+    "node": "relay1",
+    "advertisedInboxDays": 3,
+    "sentAt": "2026-12-11T11:40:51.573Z",
+    "state": "present",
+    "checks": 1,
+    "failedChecks": 0,
+    "lastSeenAgeHours": 0,
+    "goneByAgeHours": null,
+    "reappeared": false
+   },
+   {
+    "node": "relay2",
+    "advertisedInboxDays": 30,
+    "sentAt": "2026-12-11T11:40:52.307Z",
+    "state": "present",
+    "checks": 1,
+    "failedChecks": 0,
+    "lastSeenAgeHours": 0,
+    "goneByAgeHours": null,
+    "reappeared": false
+   },
+   {
+    "node": "relay3",
+    "advertisedInboxDays": 30,
+    "sentAt": "2026-12-11T11:40:52.948Z",
+    "state": "present",
+    "checks": 1,
+    "failedChecks": 0,
+    "lastSeenAgeHours": 0,
+    "goneByAgeHours": null,
+    "reappeared": false
+   },
+   {
+    "node": "relay4",
+    "advertisedInboxDays": 30,
+    "sentAt": "2026-12-11T11:40:53.896Z",
+    "state": "present",
+    "checks": 1,
+    "failedChecks": 0,
+    "lastSeenAgeHours": 0,
+    "goneByAgeHours": null,
+    "reappeared": false
+   },
+   {
+    "node": "relay5",
+    "advertisedInboxDays": 30,
+    "sentAt": "2026-12-11T11:40:54.735Z",
+    "state": "present",
+    "checks": 1,
+    "failedChecks": 0,
+    "lastSeenAgeHours": 0,
+    "goneByAgeHours": null,
+    "reappeared": false
+   }
+  ]
+ },
  "events": [
   {
    "type": "config-drift",

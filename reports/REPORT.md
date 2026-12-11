@@ -1,11 +1,17 @@
 # RelayWatch report
 
-Generated 2026-12-11T11:16:56.343Z from 38 raw observations over 1 day(s) (2026-12-11 → 2026-12-11). Observers: manual-pc, github-actions-us.
+Generated 2026-12-11T11:41:56.391Z from 38 raw observations over 1 day(s) (2026-12-11 → 2026-12-11). Observers: manual-pc, github-actions-us.
 
 ## Summary (latest snapshot, 2026-12-11T11:16:54.664Z)
 
-- **Config drift:** relay1 advertises `retention.inboxDays = 3`, while relay2, relay3, relay4, relay5 advertise `30`. This is what each node's `/v1/info` states; whether a node actually applies the setting is not tested.
+- **Config drift:** relay1 advertises `retention.inboxDays = 3`, while relay2, relay3, relay4, relay5 advertise `30`. This is what each node's `/v1/info` states; whether a node actually applies it is checked by the retention test below.
 - **Ongoing outages:** none.
+- **Retention test** (started 2026-12-11T11:40:50.105Z; one test message per node, inbox listed every 3 h without marking read; data in `data/retention/`):
+  - relay1 (advertises 3 days): test message still present at 0 h old.
+  - relay2 (advertises 30 days): test message still present at 0 h old.
+  - relay3 (advertises 30 days): test message still present at 0 h old.
+  - relay4 (advertises 30 days): test message still present at 0 h old.
+  - relay5 (advertises 30 days): test message still present at 0 h old.
 - **Events in full history:** 1 (details below).
 
 ## How to read this

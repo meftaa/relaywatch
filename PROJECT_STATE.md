@@ -8,6 +8,11 @@ Repo: https://github.com/meftaa/relaywatch (public). The collector runs on GitHu
 - First observations 2026-12-11 from two vantage points: `manual-pc` (10:22 and 10:24 UTC) and `github-actions-us` (10:42 UTC, first scheduled-workflow run, succeeded).
 - Finding: relay1 advertises `retention.inboxDays = 3`; relay2–5 advertise 30. Seen from both vantage points.
 
+## Retention test (started 2026-12-11 11:40 UTC)
+One throw-away inbox per node, one test message each, listed every 3 h without marking read (`scripts/retention-probe.mjs`).
+Public record: `data/retention/start.json`, checks: `data/retention/checks.jsonl`. Inbox keys: repo secret `RETENTION_KEYS` (never committed).
+Expected result ~2026-12-15: does relay1's message disappear around 72 h while relay2–5 keep theirs?
+
 ## MVP metric (from the brief)
 | Criterion | Status |
 |---|---|
@@ -19,7 +24,7 @@ Repo: https://github.com/meftaa/relaywatch (public). The collector runs on GitHu
 1. Second observer in another region, so outages can be told apart from one network path's problems.
 2. Static history page (timeline per node) over `reports/events.json`.
 3. Decide whether to tell TapeRelay about the relay1 drift (needs approval).
-4. Test whether relay1 actually removes inbox messages after 3 days (currently UNVERIFIED: we only see what it advertises).
+
 
 ## Not inspected
 - TapeAudit (github.com/fahad3235/tapeaudit): GitHub rate limits + repo not enabled for this session. No overlap expected, unconfirmed.

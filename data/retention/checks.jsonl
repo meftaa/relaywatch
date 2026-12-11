@@ -1,0 +1,5 @@
+{"observedAt":"2026-12-11T11:41:09.792Z","observer":"manual-pc","node":"relay1","messageId":"b8f69ec7c858aab9a3e0f9c41987706d110c58850e2a0ed2e78d163478760c0b","ok":true,"present":true,"inboxItems":1,"error":null}
+{"observedAt":"2026-12-11T11:41:10.414Z","observer":"manual-pc","node":"relay2","messageId":"317517ba1e03ba1f5212b2c8127acf311ec195dc7fee3366fafab427a3aaabc0","ok":true,"present":true,"inboxItems":1,"error":null}
+{"observedAt":"2026-12-11T11:41:10.709Z","observer":"manual-pc","node":"relay3","messageId":"9d29d5506fcd7b5fc9dce9288f47763eb24f243d52556bb6771da0dc1956c5b4","ok":true,"present":true,"inboxItems":1,"error":null}
+{"observedAt":"2026-12-11T11:41:10.964Z","observer":"manual-pc","node":"relay4","messageId":"0a1292ab5296862ab4c9bf3aab0d6d4d89ae42d1ec0d75dd7af1d731c704b3f3","ok":true,"present":true,"inboxItems":1,"error":null}
+{"observedAt":"2026-12-11T11:41:11.682Z","observer":"manual-pc","node":"relay5","messageId":"b0117620ad67468faa2170919828cf99e6c3ec491135a92f4f1e69a66c779a4e","ok":true,"present":true,"inboxItems":1,"error":null}

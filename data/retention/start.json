@@ -1,0 +1,45 @@
+{
+ "startedAt": "2026-12-11T11:40:50.105Z",
+ "nodes": [
+  {
+   "node": "relay1",
+   "account": "key:0xe4c82e2f31216cff915da8e35e0bc1b134a5509c@relay1.taperelay.com:4246",
+   "advertisedInboxDays": 3,
+   "messageId": "b8f69ec7c858aab9a3e0f9c41987706d110c58850e2a0ed2e78d163478760c0b",
+   "marker": "relaywatch retention test relay1 2026-12-11T11:40:50.105Z",
+   "sentAt": "2026-12-11T11:40:51.573Z"
+  },
+  {
+   "node": "relay2",
+   "account": "key:0xca2b761691f7fe499a4c495a83b5e42831926915@relay2.taperelay.com:4246",
+   "advertisedInboxDays": 30,
+   "messageId": "317517ba1e03ba1f5212b2c8127acf311ec195dc7fee3366fafab427a3aaabc0",
+   "marker": "relaywatch retention test relay2 2026-12-11T11:40:50.105Z",
+   "sentAt": "2026-12-11T11:40:52.307Z"
+  },
+  {
+   "node": "relay3",
+   "account": "key:0x30fe7c054685625d2232f24126964515e64faba8@relay3.taperelay.com:4246",
+   "advertisedInboxDays": 30,
+   "messageId": "9d29d5506fcd7b5fc9dce9288f47763eb24f243d52556bb6771da0dc1956c5b4",
+   "marker": "relaywatch retention test relay3 2026-12-11T11:40:50.105Z",
+   "sentAt": "2026-12-11T11:40:52.948Z"
+  },
+  {
+   "node": "relay4",
+   "account": "key:0x8ae90004dea9e37a2c5b2c03028b3e695eedd889@relay4.taperelay.com:4246",
+   "advertisedInboxDays": 30,
+   "messageId": "0a1292ab5296862ab4c9bf3aab0d6d4d89ae42d1ec0d75dd7af1d731c704b3f3",
+   "marker": "relaywatch retention test relay4 2026-12-11T11:40:50.105Z",
+   "sentAt": "2026-12-11T11:40:53.896Z"
+  },
+  {
+   "node": "relay5",
+   "account": "key:0xae0ee1a2d845d142d1becb2f48f766480201d504@relay5.taperelay.com:4246",
+   "advertisedInboxDays": 30,
+   "messageId": "b0117620ad67468faa2170919828cf99e6c3ec491135a92f4f1e69a66c779a4e",
+   "marker": "relaywatch retention test relay5 2026-12-11T11:40:50.105Z",
+   "sentAt": "2026-12-11T11:40:54.735Z"
+  }
+ ]
+}
