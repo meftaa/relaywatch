@@ -1,17 +1,17 @@
 # RelayWatch report
 
-Generated 2026-12-18T12:40:29.701Z from 731 raw observations over 8 day(s) (2026-12-11 → 2026-12-18). Observers: manual-pc, github-actions-us.
+Generated 2026-12-18T15:01:02.160Z from 742 raw observations over 8 day(s) (2026-12-11 → 2026-12-18). Observers: manual-pc, github-actions-us.
 
-## Summary (latest snapshot, 2026-12-18T12:40:21.162Z)
+## Summary (latest snapshot, 2026-12-18T15:00:53.036Z)
 
 - **Config drift:** relay1 advertises `retention.inboxDays = 3`, while relay2, relay3, relay4, relay5 advertise `30`. This is what each node's `/v1/info` states; whether a node actually applies it is checked by the retention test below.
 - **Ongoing outages:** none.
 - **Retention test** (started 2026-12-11T11:40:50.105Z; one test message per node, inbox listed every 3 h without marking read; data in `data/retention/`):
   - relay1 (advertises 3 days): test message gone between 72.3 h and 75.3 h after sending.
-  - relay2 (advertises 30 days): test message still present at 169 h old.
-  - relay3 (advertises 30 days): test message still present at 169 h old.
-  - relay4 (advertises 30 days): test message still present at 169 h old.
-  - relay5 (advertises 30 days): test message still present at 169 h old.
+  - relay2 (advertises 30 days): test message still present at 171.3 h old.
+  - relay3 (advertises 30 days): test message still present at 171.3 h old.
+  - relay4 (advertises 30 days): test message still present at 171.3 h old.
+  - relay5 (advertises 30 days): test message still present at 171.3 h old.
 - **Events in full history:** 1 (details below).
 
 ## How to read this
@@ -22,22 +22,22 @@ Generated 2026-12-18T12:40:29.701Z from 731 raw observations over 8 day(s) (2026
 
 ## Events
 
-- **Config drift** · `retention.inboxDays` · majority 30, outliers: relay1 = 3 · seen 2026-12-18T12:40:21.159Z · evidence 4c868720a6f3c8782faf11cd, 97e9253c5b2b524d2fb0ec4e, 4c4dd6c60445ee9c41981c4b, 14a953e81eaf2a9329fec81f, 091e40ad86ab69e666a28394
+- **Config drift** · `retention.inboxDays` · majority 30, outliers: relay1 = 3 · seen 2026-12-18T15:00:53.033Z · evidence 637bf893010d455a53a7c611, b200e50e706c0746052fb6f0, 402e43205335bc7d90536b69, 4fbca7ad9e45423b790d1ea0, 19b49feafcf05697f7efdc08
 
 ## Availability (all observers combined)
 
 | Endpoint | Checks | Up | Availability | p50 s | p95 s |
 |---|---|---|---|---|---|
-| relay1:4246 | 67 | 67 | 100.0% | 0.559 | 0.675 |
-| relay1:443 | 66 | 66 | 100.0% | 0.525 | 0.638 |
-| relay2:4246 | 67 | 67 | 100.0% | 0.736 | 0.813 |
-| relay2:443 | 66 | 66 | 100.0% | 0.739 | 0.809 |
-| relay3:4246 | 67 | 67 | 100.0% | 0.76 | 0.826 |
-| relay3:443 | 66 | 66 | 100.0% | 0.762 | 0.832 |
-| relay4:4246 | 67 | 67 | 100.0% | 0.862 | 0.939 |
-| relay4:443 | 66 | 66 | 100.0% | 0.865 | 0.931 |
-| relay5:4246 | 67 | 67 | 100.0% | 0.889 | 0.995 |
-| relay5:443 | 66 | 66 | 100.0% | 0.888 | 0.987 |
+| relay1:4246 | 68 | 68 | 100.0% | 0.559 | 0.675 |
+| relay1:443 | 67 | 67 | 100.0% | 0.524 | 0.638 |
+| relay2:4246 | 68 | 68 | 100.0% | 0.736 | 0.813 |
+| relay2:443 | 67 | 67 | 100.0% | 0.737 | 0.809 |
+| relay3:4246 | 68 | 68 | 100.0% | 0.76 | 0.826 |
+| relay3:443 | 67 | 67 | 100.0% | 0.762 | 0.832 |
+| relay4:4246 | 68 | 68 | 100.0% | 0.862 | 0.939 |
+| relay4:443 | 67 | 67 | 100.0% | 0.863 | 0.931 |
+| relay5:4246 | 68 | 68 | 100.0% | 0.889 | 0.995 |
+| relay5:443 | 67 | 67 | 100.0% | 0.887 | 0.987 |
 
 ## Measurement limits
 
