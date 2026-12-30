@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T18:00:47.941Z",
- "observations": 2249,
+ "generatedAt": "2026-12-30T21:00:56.352Z",
+ "observations": 2260,
  "days": 20,
  "retention": {
   "startedAt": "2026-12-11T11:40:50.105Z",
@@ -10,7 +10,7 @@
     "advertisedInboxDays": 3,
     "sentAt": "2026-12-11T11:40:51.573Z",
     "state": "gone",
-    "checks": 200,
+    "checks": 201,
     "failedChecks": 0,
     "lastSeenAgeHours": 72.3,
     "goneByAgeHours": 75.3,
@@ -21,9 +21,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:52.307Z",
     "state": "present",
-    "checks": 200,
+    "checks": 201,
     "failedChecks": 0,
-    "lastSeenAgeHours": 462.3,
+    "lastSeenAgeHours": 465.3,
     "goneByAgeHours": null,
     "reappeared": false
    },
@@ -32,9 +32,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:52.948Z",
     "state": "present",
-    "checks": 200,
+    "checks": 201,
     "failedChecks": 0,
-    "lastSeenAgeHours": 462.3,
+    "lastSeenAgeHours": 465.3,
     "goneByAgeHours": null,
     "reappeared": false
    },
@@ -43,9 +43,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:53.896Z",
     "state": "present",
-    "checks": 200,
+    "checks": 201,
     "failedChecks": 0,
-    "lastSeenAgeHours": 462.3,
+    "lastSeenAgeHours": 465.3,
     "goneByAgeHours": null,
     "reappeared": false
    },
@@ -54,9 +54,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:54.735Z",
     "state": "present",
-    "checks": 200,
+    "checks": 201,
     "failedChecks": 0,
-    "lastSeenAgeHours": 462.3,
+    "lastSeenAgeHours": 465.3,
     "goneByAgeHours": null,
     "reappeared": false
    }
@@ -77,13 +77,13 @@
    "outliers": [
     "relay1"
    ],
-   "at": "2026-12-30T18:00:41.563Z",
+   "at": "2026-12-30T21:00:49.911Z",
    "evidence": [
-    "b23e4026e037eae3d1abd27a",
-    "cdca3b9b67416aaa313ec875",
-    "7347ddfa0a22e96fe35c9fae",
-    "c6628eaf2b14cae59637cc05",
-    "97f9b33994001cf9d1e832b0"
+    "41d55b5f1f12b84a9c20b4a5",
+    "106c5554a2c2703a90fab3dd",
+    "9d2acf0b38b518ed137f8432",
+    "80c9bdc2d5826b6ea6b98e15",
+    "9761b22d43cb5460e99b361f"
    ],
    "evidenceFiles": [
     "data/observations/2026-12-30.jsonl"
@@ -92,71 +92,71 @@
  ],
  "nodes": {
   "relay1:4246": {
-   "checks": 205,
-   "up": 205,
+   "checks": 206,
+   "up": 206,
    "availability": 1,
-   "p50": 0.57,
-   "p95": 0.704
+   "p50": 0.571,
+   "p95": 0.711
   },
   "relay3:4246": {
-   "checks": 205,
-   "up": 205,
+   "checks": 206,
+   "up": 206,
    "availability": 1,
    "p50": 0.763,
    "p95": 0.826
   },
   "relay4:4246": {
-   "checks": 205,
-   "up": 205,
+   "checks": 206,
+   "up": 206,
    "availability": 1,
    "p50": 0.862,
    "p95": 0.945
   },
   "relay2:4246": {
-   "checks": 205,
-   "up": 205,
-   "availability": 1,
-   "p50": 0.741,
-   "p95": 0.819
-  },
-  "relay5:4246": {
-   "checks": 205,
-   "up": 205,
-   "availability": 1,
-   "p50": 0.899,
-   "p95": 0.995
-  },
-  "relay1:443": {
-   "checks": 204,
-   "up": 204,
-   "availability": 1,
-   "p50": 0.541,
-   "p95": 0.655
-  },
-  "relay2:443": {
-   "checks": 204,
-   "up": 204,
+   "checks": 206,
+   "up": 206,
    "availability": 1,
    "p50": 0.742,
    "p95": 0.822
   },
+  "relay5:4246": {
+   "checks": 206,
+   "up": 206,
+   "availability": 1,
+   "p50": 0.9,
+   "p95": 0.999
+  },
+  "relay1:443": {
+   "checks": 205,
+   "up": 205,
+   "availability": 1,
+   "p50": 0.541,
+   "p95": 0.659
+  },
+  "relay2:443": {
+   "checks": 205,
+   "up": 205,
+   "availability": 1,
+   "p50": 0.742,
+   "p95": 0.823
+  },
   "relay3:443": {
-   "checks": 204,
-   "up": 204,
+   "checks": 205,
+   "up": 205,
    "availability": 1,
    "p50": 0.763,
-   "p95": 0.827
+   "p95": 0.83
   },
   "relay4:443": {
-   "checks": 204,
-   "up": 204,
+   "checks": 205,
+   "up": 205,
    "availability": 1,
    "p50": 0.862,
-   "p95": 0.948
+   "p95": 0.949
   },
   "relay5:443": {
-   "checks": 204,
-   "up": 204,
+   "checks": 205,
+   "up": 205,
    "availability": 1,
    "p50": 0.899,
    "p95": 0.992
