@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T06:00:41.193Z",
- "observations": 2304,
+ "generatedAt": "2026-12-31T06:15:28.186Z",
+ "observations": 2315,
  "days": 21,
  "retention": {
   "startedAt": "2026-12-11T11:40:50.105Z",
@@ -10,7 +10,7 @@
     "advertisedInboxDays": 3,
     "sentAt": "2026-12-11T11:40:51.573Z",
     "state": "gone",
-    "checks": 205,
+    "checks": 206,
     "failedChecks": 0,
     "lastSeenAgeHours": 72.3,
     "goneByAgeHours": 75.3,
@@ -21,9 +21,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:52.307Z",
     "state": "present",
-    "checks": 205,
+    "checks": 206,
     "failedChecks": 0,
-    "lastSeenAgeHours": 474.3,
+    "lastSeenAgeHours": 474.6,
     "goneByAgeHours": null,
     "reappeared": false
    },
@@ -32,9 +32,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:52.948Z",
     "state": "present",
-    "checks": 205,
+    "checks": 206,
     "failedChecks": 0,
-    "lastSeenAgeHours": 474.3,
+    "lastSeenAgeHours": 474.6,
     "goneByAgeHours": null,
     "reappeared": false
    },
@@ -43,9 +43,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:53.896Z",
     "state": "present",
-    "checks": 205,
+    "checks": 206,
     "failedChecks": 0,
-    "lastSeenAgeHours": 474.3,
+    "lastSeenAgeHours": 474.6,
     "goneByAgeHours": null,
     "reappeared": false
    },
@@ -54,9 +54,9 @@
     "advertisedInboxDays": 30,
     "sentAt": "2026-12-11T11:40:54.735Z",
     "state": "present",
-    "checks": 205,
+    "checks": 206,
     "failedChecks": 0,
-    "lastSeenAgeHours": 474.3,
+    "lastSeenAgeHours": 474.6,
     "goneByAgeHours": null,
     "reappeared": false
    }
@@ -77,13 +77,13 @@
    "outliers": [
     "relay1"
    ],
-   "at": "2026-12-31T06:00:36.367Z",
+   "at": "2026-12-31T06:15:21.471Z",
    "evidence": [
-    "8f54dac38bdac904a68305eb",
-    "9fbaabd94c8509aa1b9bf941",
-    "8e1e5ca56efba7470580b9e0",
-    "897e438bec3a012152557f5b",
-    "83bd9496d62edad58cef4f14"
+    "0571be4f7708c6a7a1eeec8e",
+    "cddd1f1eb3f5694d93d6e4e1",
+    "6de8baf4a67a0f56649b7f85",
+    "86409857a06c471fa90953b1",
+    "0e76f884b00b6dde20796c52"
    ],
    "evidenceFiles": [
     "data/observations/2026-12-31.jsonl"
@@ -92,71 +92,71 @@
  ],
  "nodes": {
   "relay1:4246": {
-   "checks": 210,
-   "up": 210,
+   "checks": 211,
+   "up": 211,
    "availability": 1,
    "p50": 0.571,
    "p95": 0.717
   },
   "relay3:4246": {
-   "checks": 210,
-   "up": 210,
+   "checks": 211,
+   "up": 211,
    "availability": 1,
    "p50": 0.763,
    "p95": 0.827
   },
   "relay4:4246": {
-   "checks": 210,
-   "up": 210,
+   "checks": 211,
+   "up": 211,
    "availability": 1,
    "p50": 0.862,
    "p95": 0.945
   },
   "relay2:4246": {
-   "checks": 210,
-   "up": 210,
+   "checks": 211,
+   "up": 211,
    "availability": 1,
-   "p50": 0.742,
+   "p50": 0.741,
    "p95": 0.822
   },
   "relay5:4246": {
-   "checks": 210,
-   "up": 210,
+   "checks": 211,
+   "up": 211,
    "availability": 1,
-   "p50": 0.899,
+   "p50": 0.897,
    "p95": 0.999
   },
   "relay1:443": {
-   "checks": 209,
-   "up": 209,
+   "checks": 210,
+   "up": 210,
    "availability": 1,
    "p50": 0.541,
    "p95": 0.674
   },
   "relay2:443": {
-   "checks": 209,
-   "up": 209,
+   "checks": 210,
+   "up": 210,
    "availability": 1,
    "p50": 0.742,
    "p95": 0.823
   },
   "relay3:443": {
-   "checks": 209,
-   "up": 209,
+   "checks": 210,
+   "up": 210,
    "availability": 1,
    "p50": 0.763,
    "p95": 0.832
   },
   "relay4:443": {
-   "checks": 209,
-   "up": 209,
+   "checks": 210,
+   "up": 210,
    "availability": 1,
    "p50": 0.861,
    "p95": 0.949
   },
   "relay5:443": {
-   "checks": 209,
-   "up": 209,
+   "checks": 210,
+   "up": 210,
    "availability": 1,
    "p50": 0.899,
    "p95": 0.992
